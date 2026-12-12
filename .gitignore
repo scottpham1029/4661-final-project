@@ -1,5 +1,3 @@
 .DS_Store
 .vscode/
-/baseline analysis csv files/
-/ensemble learning analysis/
-/results/
+/report_support/
